@@ -1,0 +1,12 @@
+accident_id,accident_date,location,severity,casualties,vehicles_involved
+A001,2025-01-02,Nagpur,Serious,2,2
+A002,2025-01-02,Pune,Slight,1,1
+A003,2025-01-03,Nagpur,Fatal,3,2
+A004,2025-01-04,Mumbai,Serious,2,3
+A005,2025-01-05,Pune,Slight,0,1
+A006,2025-01-05,Nagpur,Serious,1,2
+A007,2025-01-06,,Slight,1,1
+A008,not-a-date,Mumbai,Fatal,2,2
+A009,2025-01-07,Pune,Serious,-1,2
+A010,2025-01-08,Mumbai,Slight,1,0
+A002,2025-01-02,Pune,Slight,1,1
